@@ -73,6 +73,8 @@
   * OpenJDK 12
 * Debugging Java Performance
   * Profilers
+     * JVisualVM
+     * Java Mission Control
 * Architecture Optimization
   * Sight Reliability Engineering
   * High Availability
