@@ -6,7 +6,7 @@
 #### Build Tools:
 1. [Ant](https://github.com/rajendrapenumalli/ant-basics/wiki)
 2. [Maven](https://github.com/rajendrapenumalli/Maven-Basics/wiki)
-3. Gradle
+3. [Gradle](https://github.com/rajendrapenumalli/GradleNotes/wiki)
 #### Languages and Scripting:
 1. Java
 2. Python
