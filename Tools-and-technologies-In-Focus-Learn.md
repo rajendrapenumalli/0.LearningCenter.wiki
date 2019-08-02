@@ -19,7 +19,7 @@
 1. [Mocha and Chai](https://github.com/rajendrapenumalli/JSUnitTesting_Mocha_Notes)
 1. Sonarqube
 1. RestAssured
-1. Selenium
+1. [Selenium](https://github.com/rajendrapenumalli/SeleniumSnippets)
 1. Appium
 1. ReadyAPI/SOAPUI
 1. ZAP Proxy
