@@ -63,6 +63,8 @@
 * Memory Profiling
   * Memory Leaks
   * Caching
+  * GC Algirithems
+  * JVM/Runtime memory
 * SQL Query Profiling
 * JDK:
   * JDK 1.7
