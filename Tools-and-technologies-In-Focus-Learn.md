@@ -49,6 +49,12 @@
 #### To keep up Technology Updates And Industry Best Practices and Use Cases
 1. Medium
 2. Dzone
+
+#### Protocols
+1. HTTP and HHTPS
+2. WS and WSS
+3. SIP and VOIP
+
 #### Testing Concepts,Templates and Terminologies  
 
 #### Performance Testing
