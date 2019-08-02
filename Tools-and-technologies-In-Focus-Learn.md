@@ -17,7 +17,7 @@
 1. Junit
 1. TestNG
 1. [Mocha and Chai](https://github.com/rajendrapenumalli/JSUnitTesting_Mocha_Notes)
-1. Sonarqube
+1. [SampleSonarQube](https://github.com/rajendrapenumalli/SampleSonarQubeProject/wiki)
 1. RestAssured
 1. [Selenium](https://github.com/rajendrapenumalli/SeleniumSnippets)
 1. Appium
