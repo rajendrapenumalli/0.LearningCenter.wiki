@@ -1,4 +1,23 @@
 ### Tools and technologies In Focus Learn
+#### Learning Contents
+1. Testing Fundamentals
+   1. Traceability-Test Coverage
+   1. TestCase Generation
+   1. TestData Generation
+1. Best Practices
+   1. Understanding the Real Use-case
+   1. 80-20 Policy
+   1. PDCA Cycle
+   1. Risk Based Approach
+   1. Application Centric Strategy
+   1. Testing Pyramid
+   1. Test Coverage
+   1. Effort Estimation
+   1. Quality Metrics/KPI's
+   1. Reporting-Dash Boards and Summary Reports
+   1. Continuous Introspection and Improvement
+   1. Standardizing Process 
+
 #### SCM:
 1. [Github](https://github.com/rajendrapenumalli/GitNotes/wiki)
 2. Gitlab
@@ -83,4 +102,4 @@
 #### Performance Testing
 
 
-#### Learning Contents
+
