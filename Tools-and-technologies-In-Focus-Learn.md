@@ -46,5 +46,5 @@
 #### To keep up Technology Updates And Industry Best Practices and UseCases
 1. Medium
 2. Dzone
- 
+#### Testing Concepts,Templates and Terminolgies  
 
