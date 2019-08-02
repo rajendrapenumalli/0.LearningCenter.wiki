@@ -61,6 +61,8 @@
 * Code Optimization
 * CPU Profiling
 * Memory Profiling
+  * Memory Leaks
+  * Caching
 * SQL Query Profiling
 * Architecture Optimization
 * JDK:
@@ -68,6 +70,8 @@
   * JDK 1.8
   * JDK 1.9
   * OpenJDK 12
+* Debugging Java Performance
+  * Profilers
 #### Performance Testing
 
 
