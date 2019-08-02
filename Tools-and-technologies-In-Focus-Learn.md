@@ -24,6 +24,7 @@
 1. ZAP Proxy
 1. Docker
 1. Mockserver
+1. SQL
 #### Artifact Repository Manager
 1. Jfrog
 2. Nexus
