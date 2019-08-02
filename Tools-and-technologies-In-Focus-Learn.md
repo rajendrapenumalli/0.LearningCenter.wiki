@@ -64,7 +64,6 @@
   * Memory Leaks
   * Caching
 * SQL Query Profiling
-* Architecture Optimization
 * JDK:
   * JDK 1.7
   * JDK 1.8
@@ -72,6 +71,11 @@
   * OpenJDK 12
 * Debugging Java Performance
   * Profilers
+* Architecture Optimization
+  * Sight Reliability Engineering
+  * High Availability
+  * Autoscalling
+
 #### Performance Testing
 
 
