@@ -57,6 +57,18 @@
 
 #### Testing Concepts,Templates and Terminologies  
 
+#### Performance Engineering
+* Code Optimization
+* CPU Profiling
+* Memory Profiling
+* SQL Query Profiling
+* Architecture Optimization
+* JDK:
+  * JDK 1.7
+  * JDK 1.8
+  * JDK 1.9
+  * OPenJDK 12
 #### Performance Testing
+
 
 #### Learning Contents
