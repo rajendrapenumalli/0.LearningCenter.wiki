@@ -1,0 +1,49 @@
+### Tools and technologies In Focus Learn
+#### SCM:
+1. Github
+2. Gitlab
+3. SVN
+#### Build Tools:
+1. Ant
+2. Maven
+3. Gradle
+#### Languages and Scripting:
+1. Java
+2. Python
+3. Node Js,Java Script
+4. Bash Scripting
+5. Groovy Scripting
+#### Automation Tools and Frameworks:
+1. Junit
+1. TestNG
+1. Sonarqube
+1. RestAssured
+1. Selenium
+1. Appium
+1. ReadyAPI/SOAPUI
+1. ZAP Proxy
+1. Docker
+1. Mockserver
+#### Artifact Repository Manager
+1. Jfrog
+2. Nexus
+#### Configuration Management Tool
+1. Puppet
+1. Ansible
+#### Platform Monitoring
+1. Cacti
+2. Logic Monitor
+#### Container Orchrastration
+1. Kubernetes
+1. AWS Fargate
+1. Eureka
+#### Build Automation Server
+1. Jenkins
+#### Servers
+1. tomcat
+1. jboss
+#### To keep up Technology Updates And Industry Best Practices and UseCases
+1. Medium
+2. Dzone
+ 
+
