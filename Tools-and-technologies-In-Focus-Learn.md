@@ -17,7 +17,7 @@
    1. Reporting-Dash Boards and Summary Reports
    1. Continuous Introspection and Improvement
    1. Standardizing Process 
-[CI_CD_Practices-and-Core-Concepts](https://github.com/rajendrapenumalli/CI_CD_Practices-and-Core-Concepts/wiki/Keywords_Keyconcepts)
+1. [CI_CD_Practices-and-Core-Concepts](https://github.com/rajendrapenumalli/CI_CD_Practices-and-Core-Concepts/wiki/Keywords_Keyconcepts)
 #### SCM:
 1. [Github](https://github.com/rajendrapenumalli/GitNotes/wiki)
 2. Gitlab
