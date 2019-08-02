@@ -67,7 +67,7 @@
   * JDK 1.7
   * JDK 1.8
   * JDK 1.9
-  * OPenJDK 12
+  * OpenJDK 12
 #### Performance Testing
 
 
