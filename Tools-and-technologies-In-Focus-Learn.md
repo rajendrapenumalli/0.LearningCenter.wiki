@@ -19,7 +19,7 @@
 1. [Mocha and Chai](https://github.com/rajendrapenumalli/JSUnitTesting_Mocha_Notes)
 1. [SampleSonarQube](https://github.com/rajendrapenumalli/SampleSonarQubeProject/wiki)
 1. [RestAssured](https://github.com/rajendrapenumalli/RestAssured-1/wiki)
-1. cURL
+1. [cURL](https://github.com/rajendrapenumalli/curl-code-snippets)
 1. wget
 1. [Selenium](https://github.com/rajendrapenumalli/SeleniumSnippets)
 1. Appium
