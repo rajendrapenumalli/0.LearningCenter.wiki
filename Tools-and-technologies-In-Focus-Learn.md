@@ -42,8 +42,8 @@
 #### Build Automation Server
 1. [Jenkins](https://github.com/rajendrapenumalli/JenkinsNotes/wiki)
 #### Servers
-1. tomcat
-1. jboss
+1. Tomcat
+1. Jboss
 #### To keep up Technology Updates And Industry Best Practices and Use Cases
 1. Medium
 2. Dzone
