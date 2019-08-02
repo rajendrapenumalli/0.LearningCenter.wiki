@@ -11,7 +11,7 @@
 1. Java
 2. Python
 3. Node Js,Java Script
-4. Bash Scripting
+4. [Bash Scripting](https://github.com/rajendrapenumalli/Shell_Scripting/wiki)
 5. Groovy Scripting
 #### Automation Tools and Frameworks:
 1. Junit
