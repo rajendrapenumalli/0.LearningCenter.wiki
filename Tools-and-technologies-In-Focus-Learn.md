@@ -16,6 +16,7 @@
 #### Automation Tools and Frameworks:
 1. Junit
 1. TestNG
+1. [Mocha and Chai](https://github.com/rajendrapenumalli/JSUnitTesting_Mocha_Notes)
 1. Sonarqube
 1. RestAssured
 1. Selenium
