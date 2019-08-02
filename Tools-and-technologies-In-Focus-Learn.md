@@ -51,7 +51,7 @@
 2. Dzone
 
 #### Protocols
-1. HTTP and HHTPS
+1. HTTP and HTTPS
 2. WS and WSS
 3. SIP and VOIP
 
