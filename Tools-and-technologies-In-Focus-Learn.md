@@ -1,5 +1,9 @@
 ### Tools and technologies In Focus Learn
 #### Learning Contents
+1. SDLC Models
+   1. Waterfall
+   1. Spiral
+   1. Agile
 1. Testing Fundamentals
    1. Traceability-Test Coverage
    1. TestCase Generation
@@ -18,6 +22,16 @@
    1. Continuous Introspection and Improvement
    1. Standardizing Process 
 1. [CI_CD_Practices-and-Core-Concepts](https://github.com/rajendrapenumalli/CI_CD_Practices-and-Core-Concepts/wiki/Keywords_Keyconcepts)
+
+1. Unit Testing
+1. Integration Testing
+1. System Testing
+1. Security Testing
+1. Performance Testing
+
+
+
+
 #### SCM:
 1. [Github](https://github.com/rajendrapenumalli/GitNotes/wiki)
 2. Gitlab
