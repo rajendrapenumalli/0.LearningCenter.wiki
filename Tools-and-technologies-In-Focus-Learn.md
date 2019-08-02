@@ -30,7 +30,7 @@
 1. Jfrog
 2. Nexus
 #### Configuration Management Tool
-1. Puppet
+1. [Puppet](https://github.com/rajendrapenumalli/PuppetNotes/wiki)
 1. Ansible
 #### Platform Monitoring
 1. Cacti
