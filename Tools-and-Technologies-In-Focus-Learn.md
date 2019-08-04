@@ -3,7 +3,7 @@
 1. SDLC Models
    1. Waterfall
    1. Spiral
-   1. Agile
+   1. [Agile Practice](https://github.com/rajendrapenumalli/Agile_Practice_Notes/wiki)
 1. Testing Fundamentals
    1. Traceability-Test Coverage
    1. TestCase Generation
