@@ -49,7 +49,8 @@
 2. Python
 3. Node Js,Java Script
 4. [Bash Scripting](https://github.com/rajendrapenumalli/Shell_Scripting/wiki)
-5. Groovy Scripting
+5. [Groovy Script Basics](https://github.com/rajendrapenumalli/GroovyScriptBasics)
+
 #### Automation Tools and Frameworks:
 1. Junit
 1. TestNG
