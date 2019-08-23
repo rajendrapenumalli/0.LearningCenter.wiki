@@ -28,6 +28,7 @@
 1. [API_Automation](https://github.com/rajendrapenumalli/API_Automation_Notes/wiki)
 1. Integration Testing
 1. System Testing
+1. UX Testing
 1. Security Testing
 1. Performance Testing
 
