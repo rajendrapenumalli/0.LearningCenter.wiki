@@ -31,6 +31,7 @@
 1. UX Testing
 1. Security Testing
 1. Performance Testing
+1. Usability Testing
 
 
 
