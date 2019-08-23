@@ -15,7 +15,7 @@
    1. Risk Based Approach
    1. Application Centric Strategy
    1. Testing Pyramid
-   1. Test Coverage
+   1. [Test Coverage](https://github.com/rajendrapenumalli/Best-Practices/wiki/Test-Coverage)
    1. Effort Estimation
    1. Quality Metrics/KPI's
    1. Reporting-Dash Boards and Summary Reports
