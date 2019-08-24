@@ -31,6 +31,9 @@
 1. UX Testing
 1. Security Testing
 1. Performance Testing
+   1. Load Testing
+   2. Stress Testing
+   3. Scalability Testing
 1. Usability Testing
 
 #### Data Formats
