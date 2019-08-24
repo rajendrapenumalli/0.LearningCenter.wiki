@@ -33,7 +33,10 @@
 1. Performance Testing
 1. Usability Testing
 
-
+#### Data Formats
+ * XML
+ * JSON
+ * YAML
 
 
 #### SCM:
