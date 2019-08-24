@@ -30,6 +30,9 @@
 1. System Testing
 1. UX Testing
 1. Security Testing
+   1. OWASP Top 10
+   1. SAN 15
+
 1. Performance Testing
    1. Load Testing
    2. Stress Testing
