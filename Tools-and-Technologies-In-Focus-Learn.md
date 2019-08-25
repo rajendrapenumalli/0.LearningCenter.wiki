@@ -70,7 +70,7 @@
 1. [wget](https://github.com/rajendrapenumalli/wget_examples)
 1. [Selenium](https://github.com/rajendrapenumalli/SeleniumSnippets)
 1. Appium
-1. ReadyAPI/SOAPUI
+1. [SOAPUI/ReadyAPI](https://github.com/rajendrapenumalli/SOAPUI-ReadyAPI-Notes/wiki)
 1. ZAP Proxy
 1. [Docker](https://github.com/rajendrapenumalli/DockerNotes/wiki)
 1. [Service Virtualisation](https://github.com/rajendrapenumalli/service_virtualisation_notes/wiki/)
