@@ -41,4 +41,15 @@
 * Shared Pipeline Libraries
 * Pipeline/Jefnkinsile
 
+### Test Tools and Frameworks
+* junit
+* mocha+chai
 
+### Languages/Scripting
+* Java
+* Groovy
+* Bash 
+
+### other Utilities
+* wget
+* cURL
