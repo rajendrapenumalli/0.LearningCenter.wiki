@@ -55,3 +55,7 @@
 ### other Utilities
 * wget
 * cURL
+
+#### Github-Jenkins-Gradle-Junit-Sonarqube-jfrog Integration
+
+#### Github-Jenkins-Gradle-mocha-jfrog Integration
