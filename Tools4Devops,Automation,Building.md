@@ -4,13 +4,17 @@
 * Gradle
 * Junit
 * Mocha+Chai
-* Jmeter
-* SOAPUI/ReadyAPI
 * Mockito
 * MockServer
 * Swagger API Doc
 * SwaggerCodeGen
+  * SOAPUI/ReadyAPI
+  * Jmeter
 * Sonarqube
+  * Sonarjava
+  * Jacoco
+  * OWASP-dependency-check plugin
+  * ZAP-sonarqube-Plugin
 * Nagios/Cacti/Logic Monitor
 * Jfrog
 * AWS
