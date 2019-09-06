@@ -64,6 +64,7 @@
 1. Junit
 1. TestNG
 1. [JS Unit Testing](https://github.com/rajendrapenumalli/JSUnitTesting_Mocha_Notes/wiki/JS_Unit_Testing)
+1  [Javascript_unit_testing: Mocha,Chai](https://github.com/rajendrapenumalli/javascript_unit_testing_notes/wiki)
 1. [SampleSonarQube](https://github.com/rajendrapenumalli/SampleSonarQubeProject/wiki)
 1. [RestAssured](https://github.com/rajendrapenumalli/RestAssured-1/wiki)
 1. [cURL](https://github.com/rajendrapenumalli/curl-code-snippets)
