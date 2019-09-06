@@ -36,6 +36,8 @@
 * FreeStyle Job Creation
 * SCM Integration
 * Jfrog Integration
+  * war file 
+  * docker images
 * Shared Pipeline Libraries
 * Pipeline/Jefnkinsile
 
