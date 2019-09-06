@@ -47,8 +47,10 @@
 
 ### Languages/Scripting
 * Java
+* javascript
 * Groovy
 * Bash 
+* Python
 
 ### other Utilities
 * wget
