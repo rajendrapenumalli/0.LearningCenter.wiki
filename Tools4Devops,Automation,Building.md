@@ -1,6 +1,8 @@
 * Github
 * Gitlab
 * Jenkins
+  * Jenkinsfile 
+  * Feedback loops
 * Gradle
 * Junit
 * Mocha+Chai
