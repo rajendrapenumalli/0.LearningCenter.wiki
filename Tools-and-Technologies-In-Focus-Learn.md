@@ -56,9 +56,10 @@
 #### Languages and Scripting:
 1. Java
 2. Python
-3. Node Js,Java Script
+3. Node.js :Java Script
 4. [Bash Scripting](https://github.com/rajendrapenumalli/Shell_Scripting/wiki)
 5. [Groovy Script Basics](https://github.com/rajendrapenumalli/GroovyScriptBasics)
+6. Go Lang
 
 #### Automation Tools and Frameworks:
 1. Junit
