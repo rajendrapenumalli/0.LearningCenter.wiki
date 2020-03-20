@@ -32,7 +32,11 @@
 1. Security Testing
    1. OWASP Top 10
    1. SAN 15
-
+   1. SOX, PCIDSS validation using UI
+   1. SOX, PCIDSS API
+   1. Hacking Infrastructure
+1. Security : Threat Modelling
+   1. 
 1. Performance Testing
    1. Load Testing
    2. Stress Testing
