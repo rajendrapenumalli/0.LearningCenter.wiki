@@ -7,3 +7,5 @@
 * Positive approach towards feedback
 * Empathy towards colleagues
 * Integrity
+* Honesty
+
