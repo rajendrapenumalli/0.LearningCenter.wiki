@@ -8,4 +8,5 @@
 * Empathy towards colleagues
 * Integrity
 * Honesty
+* Persistance
 
