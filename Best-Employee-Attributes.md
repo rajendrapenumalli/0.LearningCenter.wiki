@@ -8,5 +8,5 @@
 * Empathy towards colleagues
 * Integrity
 * Honesty
-* Persistance
-
+* Persistence
+* Constant Learning 
